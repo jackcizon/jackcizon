@@ -14,3 +14,4 @@
 - Sustainability counts.
 - Things change. People grow. Never let outdated assumptions define others.
 - Algorithmic thinking, invariants, and principles over standardized templates and implementations.
+- Do not let the outer noise disturb your inner voice.
